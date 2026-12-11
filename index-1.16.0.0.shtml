@@ -210,6 +210,19 @@ utilizes the existing Federal Geographic Data Committee (FGDC) Content Standard 
 
                 </p>
                 <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-geom">https://github.com/pds-data-dictionaries/ldd-geom</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1G00_19B0.xsd">PDS4_GEOM_1G00_19B0.xsd</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1G00_19B0.sch">PDS4_GEOM_1G00_19B0.sch</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1G00_19B0.xml">PDS4_GEOM_1G00_19B0.xml</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1G00_19B0.JSON">PDS4_GEOM_1G00_19B0.JSON</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1G00_19B0.zip">PDS4_GEOM_1G00_19B0.zip</a></li>
+                        </ul>
+                    </li>
+                    <br/>
                     <li><b>Last Updated:</b> 06/07/2022</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
                     <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-geom">https://github.com/pds-data-dictionaries/ldd-geom</a></li>
@@ -271,6 +284,34 @@ utilizes the existing Federal Geographic Data Committee (FGDC) Content Standard 
                     The Imaging Dictionary contains classes, attributes, and rules for specifying the metadata associated with imaging and spectrometer data products.
 
                 </p>
+                <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img">https://github.com/pds-data-dictionaries/ldd-img</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1950.xsd">PDS4_IMG_1G00_1950.xsd</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1950.sch">PDS4_IMG_1G00_1950.sch</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1950.xml">PDS4_IMG_1G00_1950.xml</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1950.JSON">PDS4_IMG_1G00_1950.JSON</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1950.zip">PDS4_IMG_1G00_1950.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
+                    <li><b>Last Updated:</b> 07/31/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img">https://github.com/pds-data-dictionaries/ldd-img</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1940.xsd">PDS4_IMG_1G00_1940.xsd</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1940.sch">PDS4_IMG_1G00_1940.sch</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1940.xml">PDS4_IMG_1G00_1940.xml</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1940.JSON">PDS4_IMG_1G00_1940.JSON</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1G00_1940.zip">PDS4_IMG_1G00_1940.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
                 <ul>
                     <li><b>Last Updated:</b> 04/22/2025</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
@@ -346,6 +387,20 @@ utilizes the existing Federal Geographic Data Committee (FGDC) Content Standard 
                     The Surface Imaging Dictionary contains classes, attributes, and rules for specifying the metadata associated with imaging and spectrometer data products of surface missions.
 
                 </p>
+                <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img_surface">https://github.com/pds-data-dictionaries/ldd-img_surface</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1G00_1290.xsd">PDS4_IMG_SURFACE_1G00_1290.xsd</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1G00_1290.sch">PDS4_IMG_SURFACE_1G00_1290.sch</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1G00_1290.xml">PDS4_IMG_SURFACE_1G00_1290.xml</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1G00_1290.JSON">PDS4_IMG_SURFACE_1G00_1290.JSON</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1G00_1290.zip">PDS4_IMG_SURFACE_1G00_1290.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
                 <ul>
                     <li><b>Last Updated:</b> 08/07/2023</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>

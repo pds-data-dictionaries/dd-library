@@ -94,6 +94,7 @@
 			<h3>Mission Dictionaries</h3>
 			<ul class="lddListToc">
 				<li><a href="#apollo">Apollo</a></li>
+				<li><a href="#bopps">BOPPS</a></li>
 				<li><a href="#cassini">Cassini</a></li>
 				<li><a href="#chan1">Chandrayaan-1</a></li>
 				<li><a href="#clementine">Clementine</a></li>
@@ -122,6 +123,7 @@
 				<li><a href="#nh">New Horizons</a></li>
 				<li><a href="#ody">ODY (Mars Odyssey)</a></li>
 				<li><a href="#orex">OSIRIS-REx</a></li>
+				<li><a href="#phoenix">Phoenix</a></li>
 				<li><a href="#psyche">Psyche</a></li>
 				<li><a href="#vikinglander">Viking Lander</a></li>
 				<li><a href="#vg1">Voyager 1</a></li>
@@ -143,6 +145,23 @@
 						<li><a href="/pds4/mission/apollo/v1/PDS4_APOLLO_1I00_1000.JSON">PDS4_APOLLO_1I00_1000.JSON</a></li>
 						<li><a href="/pds4/mission/apollo/v1/PDS4_APOLLO_1I00_1000.zip">PDS4_APOLLO_1I00_1000.zip</a></li>
 					</ul>
+				</ul>
+				<a class="toTop">Back to top</a>
+			</div>
+			<div id="bopps">
+				<h4>Balloon Observation Platform for Planetary Science (bopps)</h4>
+				<p>The BOPPS dictionary provides classes and attributes for working with the BOPPS mission archive data. The BOPPS mission flew in 2014.</br>
+				</p>
+				<ul>
+					<li><b>PDS4 Version:</b> 1.26.0.0</li>
+					<li><b>Posted:</b> 09/21/2026</li>
+          <ul>
+            <li><a href="/pds4/mission/bopps/v2/PDS4_BOPPS_1Q00_2000.xsd">PDS4_BOPPS_1Q00_2000.xsd</a></li>
+            <li><a href="/pds4/mission/bopps/v2/PDS4_BOPPS_1Q00_2000.sch">PDS4_BOPPS_1Q00_2000.sch</a></li>
+            <li><a href="/pds4/mission/bopps/v2/PDS4_BOPPS_1Q00_2000.xml">PDS4_BOPPS_1Q00_2000.xml</a></li>
+            <li><a href="/pds4/mission/bopps/v2/PDS4_BOPPS_1Q00_2000.JSON">PDS4_BOPPS_1Q00_2000.JSON</a></li>
+            <li><a href="/pds4/mission/bopps/v2/PDS4_BOPPS_1Q00_2000.zip">PDS4_BOPPS_1Q00_2000.zip</a></li>
+          </ul>
 				</ul>
 				<a class="toTop">Back to top</a>
 			</div>
@@ -936,6 +955,15 @@
 				</p>
 				<ul>
 					<li><b>PDS4 Version:</b> 1.20.0.0</li>
+					<li><b>Posted:</b> 06/17/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1010.xsd">PDS4_LUCY_1K00_1010.xsd</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1010.sch">PDS4_LUCY_1K00_1010.sch</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1010.xml">PDS4_LUCY_1K00_1010.xml</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1010.JSON">PDS4_LUCY_1K00_1010.JSON</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1010.zip">PDS4_LUCY_1K00_1010.zip</a></li>
+					</ul>
+					<li><b>PDS4 Version:</b> 1.20.0.0</li>
 					<li><b>Posted:</b> 12/23/2024</li>
 					<ul>
 						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1000.xsd">PDS4_LUCY_1K00_1000.xsd</a></li>
@@ -943,6 +971,17 @@
 						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1000.xml">PDS4_LUCY_1K00_1000.xml</a></li>
 						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1000.JSON">PDS4_LUCY_1K00_1000.JSON</a></li>
 						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1K00_1000.zip">PDS4_LUCY_1K00_1000.zip</a></li>
+					</ul>
+				</ul>
+				<ul>
+					<li><b>PDS4 Version:</b> 1.18.0.0</li>
+					<li><b>Posted:</b> 06/17/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1I00_1010.xsd">PDS4_LUCY_1I00_1010.xsd</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1I00_1010.sch">PDS4_LUCY_1I00_1010.sch</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1I00_1010.xml">PDS4_LUCY_1I00_1010.xml</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1I00_1010.JSON">PDS4_LUCY_1I00_1010.JSON</a></li>
+						<li><a href="/pds4/mission/lucy/v1/PDS4_LUCY_1I00_1010.zip">PDS4_LUCY_1I00_1010.zip</a></li>
 					</ul>
 					<li><b>PDS4 Version:</b> 1.18.0.0</li>
 					<li><b>Posted:</b> 12/23/2024</li>
@@ -1558,6 +1597,17 @@
 				<p>The Near Horizons Mission Dictionary (nh) to support the PDS3 to PDS4 migration.
 				</p>
 				<ul>
+					<li><b>PDS4 Version:</b> 1.26.0.0</li>
+					<li><b>Posted:</b> 06/12/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1Q00_1210.xsd">PDS4_NH_1Q00_1210.xsd</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1Q00_1210.sch">PDS4_NH_1Q00_1210.sch</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1Q00_1210.xml">PDS4_NH_1Q00_1210.xml</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1Q00_1210.JSON">PDS4_NH_1Q00_1210.JSON</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1Q00_1210.zip">PDS4_NH_1Q00_1210.zip</a></li>
+					</ul>
+				</ul>
+				<ul>
 					<li><b>PDS4 Version:</b> 1.23.0.0</li>
 					<li><b>Posted:</b> 03/27/2025</li>
 					<ul>
@@ -1603,6 +1653,15 @@
 				</ul>
 				<ul>
 					<li><b>PDS4 Version:</b> 1.19.0.0</li>
+					<li><b>Posted:</b> 06/12/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1210.xsd">PDS4_NH_1J00_1210.xsd</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1210.sch">PDS4_NH_1J00_1210.sch</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1210.xml">PDS4_NH_1J00_1210.xml</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1210.JSON">PDS4_NH_1J00_1210.JSON</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1210.zip">PDS4_NH_1J00_1210.zip</a></li>
+					</ul>
+					<li><b>PDS4 Version:</b> 1.19.0.0</li>
 					<li><b>Posted:</b> 03/27/2025</li>
 					<ul>
 						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1200.xsd">PDS4_NH_1J00_1200.xsd</a></li>
@@ -1611,19 +1670,15 @@
 						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1200.JSON">PDS4_NH_1J00_1200.JSON</a></li>
 						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1200.zip">PDS4_NH_1J00_1200.zip</a></li>
 					</ul>
-				</ul>
-	<ul>
-		<li><b>PDS4 Version:</b> 1.19.0.0</li>
-		<li><b>Posted:</b> 06/21/2024</li>
-		<ul>
-			<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.xsd">PDS4_NH_1J00_1100.xsd</a></li>
-			<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.sch">PDS4_NH_1J00_1100.sch</a></li>
-			<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.xml">PDS4_NH_1J00_1100.xml</a></li>
-			<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.JSON">PDS4_NH_1J00_1100.JSON</a></li>
-			<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.zip">PDS4_NH_1J00_1100.zip</a></li>
-		</ul>
-	</ul>
-				<ul>
+					<li><b>PDS4 Version:</b> 1.19.0.0</li>
+					<li><b>Posted:</b> 06/21/2024</li>
+					<ul>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.xsd">PDS4_NH_1J00_1100.xsd</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.sch">PDS4_NH_1J00_1100.sch</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.xml">PDS4_NH_1J00_1100.xml</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.JSON">PDS4_NH_1J00_1100.JSON</a></li>
+						<li><a href="/pds4/mission/nh/v1/PDS4_NH_1J00_1100.zip">PDS4_NH_1J00_1100.zip</a></li>
+					</ul>
 					<li><b>PDS4 Version:</b> 1.19.0.0</li>
 					<li><b>Posted:</b> 12/23/2023</li>
 					<ul>
@@ -1640,6 +1695,16 @@
 				<p>The Mars Odyssey Mission Dictionary (ody) for mission specific needs for the 2001 Mars Odyssey.
 				</p>
 				<ul>
+					<li><b>PDS4 Version:</b> 1.21.0.0</li>
+					<li><b>Posted:</b> 09/22/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1L00_1040.xsd">PDS4_ODY_1L00_1040.xsd</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1L00_1040.sch">PDS4_ODY_1L00_1040.sch</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1L00_1040.xml">PDS4_ODY_1L00_1040.xml</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1L00_1040.JSON">PDS4_ODY_1L00_1040.JSON</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1L00_1040.zip">PDS4_ODY_1L00_1040.zip</a></li>
+					</ul>
+
 					<li><b>PDS4 Version:</b> 1.21.0.0</li>
 					<li><b>Posted:</b> 01/09/2026</li>
 					<ul>
@@ -1682,6 +1747,16 @@
 				</ul>
 				<ul>
 					<li><b>PDS4 Version:</b> 1.20.0.0</li>
+					<li><b>Posted:</b> 09/22/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1K00_1040.xsd">PDS4_ODY_1K00_1040.xsd</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1K00_1040.sch">PDS4_ODY_1K00_1040.sch</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1K00_1040.xml">PDS4_ODY_1K00_1040.xml</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1K00_1040.JSON">PDS4_ODY_1K00_1040.JSON</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1K00_1040.zip">PDS4_ODY_1K00_1040.zip</a></li>
+					</ul>
+
+					<li><b>PDS4 Version:</b> 1.20.0.0</li>
 					<li><b>Posted:</b> 01/09/2026</li>
 					<ul>
 						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1K00_1030.xsd">PDS4_ODY_1K00_1030.xsd</a></li>
@@ -1722,6 +1797,16 @@
 					</ul>
 				</ul>
 				<ul>
+					<li><b>PDS4 Version:</b> 1.19.0.0</li>
+					<li><b>Posted:</b> 09/22/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1J00_1040.xsd">PDS4_ODY_1J00_1040.xsd</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1J00_1040.sch">PDS4_ODY_1J00_1040.sch</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1J00_1040.xml">PDS4_ODY_1J00_1040.xml</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1J00_1040.JSON">PDS4_ODY_1J00_1040.JSON</a></li>
+						<li><a href="/pds4/mission/ody/v1/PDS4_ODY_1J00_1040.zip">PDS4_ODY_1J00_1040.zip</a></li>
+					</ul>
+					
 					<li><b>PDS4 Version:</b> 1.19.0.0</li>
 					<li><b>Posted:</b> 01/09/2026</li>
 					<ul>
@@ -1824,11 +1909,56 @@
 				<a class="toTop">Back to top</a>
 			</div>
 
+			<div id="phoenix">
+				<h4>Phoenix (phoenix)</h4>
+				<p>The Mars Phoenix Mission Dictionary (phoenix) contains classes and attributes specific to the Phoenix mission and its instruments.</br>
+				</p>
+				<ul>
+					<li><b>PDS4 Version:</b> 1.26.0.0</li>
+					<li><b>Posted:</b> 06/20/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1Q00_1000.xsd">PDS4_PHOENIX_1Q00_1000.xsd</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1Q00_1000.sch">PDS4_PHOENIX_1Q00_1000.sch</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1Q00_1000.xml">PDS4_PHOENIX_1Q00_1000.xml</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1Q00_1000.JSON">PDS4_PHOENIX_1Q00_1000.JSON</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1Q00_1000.zip">PDS4_PHOENIX_1Q00_1000.zip</a></li>
+					</ul>
+					<li><b>PDS4 Version:</b> 1.25.0.0</li>
+					<li><b>Posted:</b> 06/20/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1P00_1000.xsd">PDS4_PHOENIX_1P00_1000.xsd</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1P00_1000.sch">PDS4_PHOENIX_1P00_1000.sch</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1P00_1000.xml">PDS4_PHOENIX_1P00_1000.xml</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1P00_1000.JSON">PDS4_PHOENIX_1P00_1000.JSON</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1P00_1000.zip">PDS4_PHOENIX_1P00_1000.zip</a></li>
+					</ul>
+					<li><b>PDS4 Version:</b> 1.24.0.0</li>
+					<li><b>Posted:</b> 06/20/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1O00_1000.xsd">PDS4_PHOENIX_1O00_1000.xsd</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1O00_1000.sch">PDS4_PHOENIX_1O00_1000.sch</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1O00_1000.xml">PDS4_PHOENIX_1O00_1000.xml</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1O00_1000.JSON">PDS4_PHOENIX_1O00_1000.JSON</a></li>
+						<li><a href="/pds4/mission/phoenix/v1/PDS4_PHOENIX_1O00_1000.zip">PDS4_PHOENIX_1O00_1000.zip</a></li>
+					</ul>
+				</ul>
+				<a class="toTop">Back to top</a>
+			</div>
+
 			<div id="psyche">
 				<h4>Psyche (psyche)</h4>
 				<p>The Psyche mission dictionary (psyche) contains classes, attributes, and rules specific to the Psyche mission and its instruments.
 				</p>
 				<ul>
+					<li><b>PDS4 Version:</b> 1.22.0.0</li>
+					<li><b>Posted:</b> 11/12/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1100.xsd">PDS4_PSYCHE_1M00_1100.xsd</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1100.sch">PDS4_PSYCHE_1M00_1100.sch</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1100.xml">PDS4_PSYCHE_1M00_1100.xml</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1100.JSON">PDS4_PSYCHE_1M00_1100.JSON</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1100.zip">PDS4_PSYCHE_1M00_1100.zip</a></li>
+					</ul>
 					<li><b>PDS4 Version:</b> 1.22.0.0</li>
 					<li><b>Posted:</b> 05/21/2026</li>
 					<ul>
@@ -1837,6 +1967,26 @@
 						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1000.xml">PDS4_PSYCHE_1M00_1000.xml</a></li>
 						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1000.JSON">PDS4_PSYCHE_1M00_1000.JSON</a></li>
 						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1M00_1000.zip">PDS4_PSYCHE_1M00_1000.zip</a></li>
+					</ul>
+				</ul>
+				<ul>
+					<li><b>PDS4 Version:</b> 1.20.0.0</li>
+					<li><b>Posted:</b> 11/12/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1100.xsd">PDS4_PSYCHE_1K00_1100.xsd</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1100.sch">PDS4_PSYCHE_1K00_1100.sch</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1100.xml">PDS4_PSYCHE_1K00_1100.xml</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1100.JSON">PDS4_PSYCHE_1K00_1100.JSON</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1100.zip">PDS4_PSYCHE_1K00_1100.zip</a></li>
+					</ul>
+					<li><b>PDS4 Version:</b> 1.20.0.0</li>
+					<li><b>Posted:</b> 08/19/2026</li>
+					<ul>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1000.xsd">PDS4_PSYCHE_1K00_1000.xsd</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1000.sch">PDS4_PSYCHE_1K00_1000.sch</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1000.xml">PDS4_PSYCHE_1K00_1000.xml</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1000.JSON">PDS4_PSYCHE_1K00_1000.JSON</a></li>
+						<li><a href="/pds4/mission/psyche/v1/PDS4_PSYCHE_1K00_1000.zip">PDS4_PSYCHE_1K00_1000.zip</a></li>
 					</ul>
 				</ul>
 			</div>

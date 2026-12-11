@@ -112,6 +112,7 @@
 				<li><a href="#msss_cam_mh">MSSS Camera Mini-header</a></li>
 				<li><a href="#multi">Multidimensional</a></li>
 				<li><a href="#nucspec">Nuclear Spectroscopy</a></li>
+                <li><a href="#ops">PDS Operations</a></li>
 				<li><a href="#particle">Particle</a></li>
 				<li><a href="#proc">Processing_Information</a></li>
 				<li><a href="#radar">Radar</a></li>
@@ -237,6 +238,19 @@
 
                 </p>
                 <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-geom">https://github.com/pds-data-dictionaries/ldd-geom</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1L00_19B0.xsd">PDS4_GEOM_1L00_19B0.xsd</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1L00_19B0.sch">PDS4_GEOM_1L00_19B0.sch</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1L00_19B0.xml">PDS4_GEOM_1L00_19B0.xml</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1L00_19B0.JSON">PDS4_GEOM_1L00_19B0.JSON</a></li>
+                            <li><a href="/pds4/geom/v1/PDS4_GEOM_1L00_19B0.zip">PDS4_GEOM_1L00_19B0.zip</a></li>
+                        </ul>
+                    </li>
+                    <br/>
                     <li><b>Last Updated:</b> 11/03/2023</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
                     <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-geom">https://github.com/pds-data-dictionaries/ldd-geom</a></li>
@@ -259,6 +273,34 @@
                     The Imaging Dictionary contains classes, attributes, and rules for specifying the metadata associated with imaging and spectrometer data products.
 
                 </p>
+                <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img">https://github.com/pds-data-dictionaries/ldd-img</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1950.xsd">PDS4_IMG_1L00_1950.xsd</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1950.sch">PDS4_IMG_1L00_1950.sch</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1950.xml">PDS4_IMG_1L00_1950.xml</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1950.JSON">PDS4_IMG_1L00_1950.JSON</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1950.zip">PDS4_IMG_1L00_1950.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
+                    <li><b>Last Updated:</b> 07/31/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img">https://github.com/pds-data-dictionaries/ldd-img</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1940.xsd">PDS4_IMG_1L00_1940.xsd</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1940.sch">PDS4_IMG_1L00_1940.sch</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1940.xml">PDS4_IMG_1L00_1940.xml</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1940.JSON">PDS4_IMG_1L00_1940.JSON</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1L00_1940.zip">PDS4_IMG_1L00_1940.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
                 <ul>
                     <li><b>Last Updated:</b> 07/14/2025</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
@@ -296,6 +338,20 @@
                     The Surface Imaging Dictionary contains classes, attributes, and rules for specifying the metadata associated with imaging and spectrometer data products of surface missions.
 
                 </p>
+                <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img_surface">https://github.com/pds-data-dictionaries/ldd-img_surface</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1L00_1290.xsd">PDS4_IMG_SURFACE_1L00_1290.xsd</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1L00_1290.sch">PDS4_IMG_SURFACE_1L00_1290.sch</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1L00_1290.xml">PDS4_IMG_SURFACE_1L00_1290.xml</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1L00_1290.JSON">PDS4_IMG_SURFACE_1L00_1290.JSON</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1L00_1290.zip">PDS4_IMG_SURFACE_1L00_1290.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
                 <ul>
                     <li><b>Last Updated:</b> 11/13/2023</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
@@ -343,6 +399,20 @@
 
                 </p>
                 <ul>
+                    <li><b>Last Updated:</b> 09/04/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-msn">https://github.com/pds-data-dictionaries/ldd-msn</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1L00_1330.xsd">PDS4_MSN_1L00_1330.xsd</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1L00_1330.sch">PDS4_MSN_1L00_1330.sch</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1L00_1330.xml">PDS4_MSN_1L00_1330.xml</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1L00_1330.JSON">PDS4_MSN_1L00_1330.JSON</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1L00_1330.zip">PDS4_MSN_1L00_1330.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
                     <li><b>Last Updated:</b> 11/13/2023</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
                     <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-msn">https://github.com/pds-data-dictionaries/ldd-msn</a></li>
@@ -365,6 +435,20 @@
                     The Surface Mission Dictionary contains classes, attributes, and rules for specifying metadata elements which are specific to the data products of surface missions but are common among multiple such missions.
 
                 </p>
+                <ul>
+                    <li><b>Last Updated:</b> 09/04/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-msn_surface">https://github.com/pds-data-dictionaries/ldd-msn_surface</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1L00_1310.xsd">PDS4_MSN_SURFACE_1L00_1310.xsd</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1L00_1310.sch">PDS4_MSN_SURFACE_1L00_1310.sch</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1L00_1310.xml">PDS4_MSN_SURFACE_1L00_1310.xml</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1L00_1310.JSON">PDS4_MSN_SURFACE_1L00_1310.JSON</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1L00_1310.zip">PDS4_MSN_SURFACE_1L00_1310.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
                 <ul>
                     <li><b>Last Updated:</b> 11/13/2023</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
@@ -445,6 +529,29 @@
                             <li><a href="/pds4/nucspec/v1/PDS4_NUCSPEC_1L00_1100.xml">PDS4_NUCSPEC_1L00_1100.xml</a></li>
                             <li><a href="/pds4/nucspec/v1/PDS4_NUCSPEC_1L00_1100.JSON">PDS4_NUCSPEC_1L00_1100.JSON</a></li>
                             <li><a href="/pds4/nucspec/v1/PDS4_NUCSPEC_1L00_1100.zip">PDS4_NUCSPEC_1L00_1100.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <p><a class="toTop">Back to top</a></p>
+            </div>
+
+            <div id="ops">
+                <h4>PDS Operations (ops)</h4>
+                <p>
+                    The PDS Operations dictionary contains operations metadata appended to PDS4 metadata in order to support PDS Core Services, such as the Registry.
+
+                </p>
+                <ul>
+                    <li><b>Last Updated:</b> 11/15/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-ops">https://github.com/pds-data-dictionaries/ldd-ops</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/ops/v1/PDS4_OPS_1L00_1000.xsd">PDS4_OPS_1L00_1000.xsd</a></li>
+                            <li><a href="/pds4/ops/v1/PDS4_OPS_1L00_1000.sch">PDS4_OPS_1L00_1000.sch</a></li>
+                            <li><a href="/pds4/ops/v1/PDS4_OPS_1L00_1000.xml">PDS4_OPS_1L00_1000.xml</a></li>
+                            <li><a href="/pds4/ops/v1/PDS4_OPS_1L00_1000.JSON">PDS4_OPS_1L00_1000.JSON</a></li>
+                            <li><a href="/pds4/ops/v1/PDS4_OPS_1L00_1000.zip">PDS4_OPS_1L00_1000.zip</a></li>
                         </ul>
                     </li>
                 </ul>

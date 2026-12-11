@@ -259,6 +259,34 @@
 
                 </p>
                 <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img">https://github.com/pds-data-dictionaries/ldd-img</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1950.xsd">PDS4_IMG_1M00_1950.xsd</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1950.sch">PDS4_IMG_1M00_1950.sch</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1950.xml">PDS4_IMG_1M00_1950.xml</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1950.JSON">PDS4_IMG_1M00_1950.JSON</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1950.zip">PDS4_IMG_1M00_1950.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
+                    <li><b>Last Updated:</b> 07/31/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img">https://github.com/pds-data-dictionaries/ldd-img</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1940.xsd">PDS4_IMG_1M00_1940.xsd</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1940.sch">PDS4_IMG_1M00_1940.sch</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1940.xml">PDS4_IMG_1M00_1940.xml</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1940.JSON">PDS4_IMG_1M00_1940.JSON</a></li>
+                            <li><a href="/pds4/img/v1/PDS4_IMG_1M00_1940.zip">PDS4_IMG_1M00_1940.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
                     <li><b>Last Updated:</b> 07/14/2025</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
                     <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img">https://github.com/pds-data-dictionaries/ldd-img</a></li>
@@ -295,6 +323,20 @@
                     The Surface Imaging Dictionary contains classes, attributes, and rules for specifying the metadata associated with imaging and spectrometer data products of surface missions.
 
                 </p>
+                <ul>
+                    <li><b>Last Updated:</b> 09/21/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-img_surface">https://github.com/pds-data-dictionaries/ldd-img_surface</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1M00_1290.xsd">PDS4_IMG_SURFACE_1M00_1290.xsd</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1M00_1290.sch">PDS4_IMG_SURFACE_1M00_1290.sch</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1M00_1290.xml">PDS4_IMG_SURFACE_1M00_1290.xml</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1M00_1290.JSON">PDS4_IMG_SURFACE_1M00_1290.JSON</a></li>
+                            <li><a href="/pds4/img_surface/v1/PDS4_IMG_SURFACE_1M00_1290.zip">PDS4_IMG_SURFACE_1M00_1290.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
                 <ul>
                     <li><b>Last Updated:</b> 06/04/2024</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
@@ -342,6 +384,20 @@
 
                 </p>
                 <ul>
+                    <li><b>Last Updated:</b> 09/04/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-msn">https://github.com/pds-data-dictionaries/ldd-msn</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1M00_1330.xsd">PDS4_MSN_1M00_1330.xsd</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1M00_1330.sch">PDS4_MSN_1M00_1330.sch</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1M00_1330.xml">PDS4_MSN_1M00_1330.xml</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1M00_1330.JSON">PDS4_MSN_1M00_1330.JSON</a></li>
+                            <li><a href="/pds4/msn/v1/PDS4_MSN_1M00_1330.zip">PDS4_MSN_1M00_1330.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul>
                     <li><b>Last Updated:</b> 06/04/2024</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
                     <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-msn">https://github.com/pds-data-dictionaries/ldd-msn</a></li>
@@ -364,6 +420,20 @@
                     The Surface Mission Dictionary contains classes, attributes, and rules for specifying metadata elements which are specific to the data products of surface missions but are common among multiple such missions.
 
                 </p>
+                <ul>
+                    <li><b>Last Updated:</b> 09/04/2026</li>
+                    <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
+                    <li><b>Github Repo:</b> <a href="https://github.com/pds-data-dictionaries/ldd-msn_surface">https://github.com/pds-data-dictionaries/ldd-msn_surface</a></li>
+                    <li><b>Data Dictionary Files:</b>
+                        <ul>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1M00_1310.xsd">PDS4_MSN_SURFACE_1M00_1310.xsd</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1M00_1310.sch">PDS4_MSN_SURFACE_1M00_1310.sch</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1M00_1310.xml">PDS4_MSN_SURFACE_1M00_1310.xml</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1M00_1310.JSON">PDS4_MSN_SURFACE_1M00_1310.JSON</a></li>
+                            <li><a href="/pds4/msn_surface/v1/PDS4_MSN_SURFACE_1M00_1310.zip">PDS4_MSN_SURFACE_1M00_1310.zip</a></li>
+                        </ul>
+                    </li>
+                </ul>
                 <ul>
                     <li><b>Last Updated:</b> 06/04/2024</li>
                     <li><b>Issue Tracking:</b> <a href="https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues">https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues</a></li>
