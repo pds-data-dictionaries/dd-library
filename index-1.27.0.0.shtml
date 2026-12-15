@@ -281,9 +281,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-disp">https://pds-data-dictionaries.github.io/ldd-disp</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch32.html">PDS4 1.27.0.0(1R00) WebHelp#ch32</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch36.html">PDS4 1.27.0.0(1R00) WebHelp#ch36</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch33.html">PDS4 1.27.0.0(1R00) WebHelp#ch33</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch37.html">PDS4 1.27.0.0(1R00) WebHelp#ch37</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -313,9 +313,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-ebt">https://pds-data-dictionaries.github.io/ldd-ebt</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch36.html">PDS4 1.27.0.0(1R00) WebHelp#ch36</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch40.html">PDS4 1.27.0.0(1R00) WebHelp#ch40</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch37.html">PDS4 1.27.0.0(1R00) WebHelp#ch37</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch41.html">PDS4 1.27.0.0(1R00) WebHelp#ch41</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> -</li>
@@ -338,9 +338,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-epncore">https://pds-data-dictionaries.github.io/ldd-epncore</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch38.html">PDS4 1.27.0.0(1R00) WebHelp#ch38</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch42.html">PDS4 1.27.0.0(1R00) WebHelp#ch42</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch39.html">PDS4 1.27.0.0(1R00) WebHelp#ch39</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch43.html">PDS4 1.27.0.0(1R00) WebHelp#ch43</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> -</li>
@@ -363,9 +363,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-geom/">https://pds-data-dictionaries.github.io/ldd-geom/</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch42.html">PDS4 1.27.0.0(1R00) WebHelp#ch42</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch46.html">PDS4 1.27.0.0(1R00) WebHelp#ch46</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch43.html">PDS4 1.27.0.0(1R00) WebHelp#ch43</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch47.html">PDS4 1.27.0.0(1R00) WebHelp#ch47</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -395,9 +395,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-img/">https://pds-data-dictionaries.github.io/ldd-img/</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch48.html">PDS4 1.27.0.0(1R00) WebHelp#ch48</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch52.html">PDS4 1.27.0.0(1R00) WebHelp#ch52</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch49.html">PDS4 1.27.0.0(1R00) WebHelp#ch49</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch53.html">PDS4 1.27.0.0(1R00) WebHelp#ch53</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -427,9 +427,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-img_surface">https://pds-data-dictionaries.github.io/ldd-img_surface</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch50.html">PDS4 1.27.0.0(1R00) WebHelp#ch50</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch54.html">PDS4 1.27.0.0(1R00) WebHelp#ch54</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch51.html">PDS4 1.27.0.0(1R00) WebHelp#ch51</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch55.html">PDS4 1.27.0.0(1R00) WebHelp#ch55</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -459,9 +459,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-ml">https://pds-data-dictionaries.github.io/ldd-ml</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch74.html">PDS4 1.27.0.0(1R00) WebHelp#ch74</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch78.html">PDS4 1.27.0.0(1R00) WebHelp#ch78</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch75.html">PDS4 1.27.0.0(1R00) WebHelp#ch75</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch79.html">PDS4 1.27.0.0(1R00) WebHelp#ch79</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -491,9 +491,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-msn">https://pds-data-dictionaries.github.io/ldd-msn</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch80.html">PDS4 1.27.0.0(1R00) WebHelp#ch80</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch84.html">PDS4 1.27.0.0(1R00) WebHelp#ch84</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch81.html">PDS4 1.27.0.0(1R00) WebHelp#ch81</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch85.html">PDS4 1.27.0.0(1R00) WebHelp#ch85</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -523,9 +523,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-msn_surface">https://pds-data-dictionaries.github.io/ldd-msn_surface</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch82.html">PDS4 1.27.0.0(1R00) WebHelp#ch82</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch86.html">PDS4 1.27.0.0(1R00) WebHelp#ch86</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch83.html">PDS4 1.27.0.0(1R00) WebHelp#ch83</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch87.html">PDS4 1.27.0.0(1R00) WebHelp#ch87</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -555,9 +555,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-msss_cam_mh">https://pds-data-dictionaries.github.io/ldd-msss_cam_mh</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch84.html">PDS4 1.27.0.0(1R00) WebHelp#ch84</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch88.html">PDS4 1.27.0.0(1R00) WebHelp#ch88</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch85.html">PDS4 1.27.0.0(1R00) WebHelp#ch85</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch89.html">PDS4 1.27.0.0(1R00) WebHelp#ch89</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -587,9 +587,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-multi">https://pds-data-dictionaries.github.io/ldd-multi</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch86.html">PDS4 1.27.0.0(1R00) WebHelp#ch86</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch90.html">PDS4 1.27.0.0(1R00) WebHelp#ch90</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch87.html">PDS4 1.27.0.0(1R00) WebHelp#ch87</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch91.html">PDS4 1.27.0.0(1R00) WebHelp#ch91</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -619,9 +619,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-nucspec">https://pds-data-dictionaries.github.io/ldd-nucspec</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch96.html">PDS4 1.27.0.0(1R00) WebHelp#ch96</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch100.html">PDS4 1.27.0.0(1R00) WebHelp#ch100</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch97.html">PDS4 1.27.0.0(1R00) WebHelp#ch97</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch101.html">PDS4 1.27.0.0(1R00) WebHelp#ch101</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 12/02/2026</li>
@@ -651,9 +651,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-ops">https://pds-data-dictionaries.github.io/ldd-ops</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch100.html">PDS4 1.27.0.0(1R00) WebHelp#ch100</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch104.html">PDS4 1.27.0.0(1R00) WebHelp#ch104</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch101.html">PDS4 1.27.0.0(1R00) WebHelp#ch101</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch105.html">PDS4 1.27.0.0(1R00) WebHelp#ch105</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/30/2026</li>
@@ -683,9 +683,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-particle">https://pds-data-dictionaries.github.io/ldd-particle</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch102.html">PDS4 1.27.0.0(1R00) WebHelp#ch102</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch106.html">PDS4 1.27.0.0(1R00) WebHelp#ch106</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch103.html">PDS4 1.27.0.0(1R00) WebHelp#ch103</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch107.html">PDS4 1.27.0.0(1R00) WebHelp#ch107</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/20/2026</li>
@@ -715,9 +715,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-proc">https://pds-data-dictionaries.github.io/ldd-proc</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch106.html">PDS4 1.27.0.0(1R00) WebHelp#ch106</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch110.html">PDS4 1.27.0.0(1R00) WebHelp#ch110</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch107.html">PDS4 1.27.0.0(1R00) WebHelp#ch107</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch111.html">PDS4 1.27.0.0(1R00) WebHelp#ch111</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 12/02/2026</li>
@@ -747,9 +747,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-prov">https://pds-data-dictionaries.github.io/ldd-prov</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch108.html">PDS4 1.27.0.0(1R00) WebHelp#ch108</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch112.html">PDS4 1.27.0.0(1R00) WebHelp#ch112</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch109.html">PDS4 1.27.0.0(1R00) WebHelp#ch109</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch113.html">PDS4 1.27.0.0(1R00) WebHelp#ch113</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/29/2026</li>
@@ -779,9 +779,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-radar">https://pds-data-dictionaries.github.io/ldd-radar</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch112.html">PDS4 1.27.0.0(1R00) WebHelp#ch112</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch116.html">PDS4 1.27.0.0(1R00) WebHelp#ch116</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch113.html">PDS4 1.27.0.0(1R00) WebHelp#ch113</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch117.html">PDS4 1.27.0.0(1R00) WebHelp#ch117</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/30/2026</li>
@@ -811,9 +811,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-rings">https://pds-data-dictionaries.github.io/ldd-rings</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch114.html">PDS4 1.27.0.0(1R00) WebHelp#ch114</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch118.html">PDS4 1.27.0.0(1R00) WebHelp#ch118</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch115.html">PDS4 1.27.0.0(1R00) WebHelp#ch115</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch119.html">PDS4 1.27.0.0(1R00) WebHelp#ch119</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> -</li>
@@ -836,9 +836,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-samp">https://pds-data-dictionaries.github.io/ldd-samp</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#chNone.html">PDS4 1.27.0.0(1R00) WebHelp#chNone</a>
+                    <b>Specification (Classes):</b> -
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#chNone.html">PDS4 1.27.0.0(1R00) WebHelp#chNone</a>
+                    <b>Specification (Attributes):</b> -
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> -</li>
@@ -861,9 +861,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-sb">https://pds-data-dictionaries.github.io/ldd-sb</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch116.html">PDS4 1.27.0.0(1R00) WebHelp#ch116</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch120.html">PDS4 1.27.0.0(1R00) WebHelp#ch120</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch117.html">PDS4 1.27.0.0(1R00) WebHelp#ch117</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch121.html">PDS4 1.27.0.0(1R00) WebHelp#ch121</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> -</li>
@@ -886,9 +886,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-speclib">https://pds-data-dictionaries.github.io/ldd-speclib</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch120.html">PDS4 1.27.0.0(1R00) WebHelp#ch120</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch124.html">PDS4 1.27.0.0(1R00) WebHelp#ch124</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch121.html">PDS4 1.27.0.0(1R00) WebHelp#ch121</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch125.html">PDS4 1.27.0.0(1R00) WebHelp#ch125</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 11/23/2026</li>
@@ -918,9 +918,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-spectral">https://pds-data-dictionaries.github.io/ldd-spectral</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch118.html">PDS4 1.27.0.0(1R00) WebHelp#ch118</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch122.html">PDS4 1.27.0.0(1R00) WebHelp#ch122</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch119.html">PDS4 1.27.0.0(1R00) WebHelp#ch119</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch123.html">PDS4 1.27.0.0(1R00) WebHelp#ch123</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> -</li>
@@ -943,9 +943,9 @@
                     <br>
                     <b>Read the Docs:</b> <a href="https://pds-data-dictionaries.github.io/ldd-survey">https://pds-data-dictionaries.github.io/ldd-survey</a>
                     <br>
-                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch122.html">PDS4 1.27.0.0(1R00) WebHelp#ch122</a>
+                    <b>Specification (Classes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch126.html">PDS4 1.27.0.0(1R00) WebHelp#ch126</a>
                     <br>
-                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch123.html">PDS4 1.27.0.0(1R00) WebHelp#ch123</a>
+                    <b>Specification (Attributes):</b> <a href="/datastandards/documents/dd/v1/PDS4_PDS_DD_1R00/#ch127.html">PDS4 1.27.0.0(1R00) WebHelp#ch127</a>
                 </p>
                 <ul>
                     <li><b>Last Updated:</b> 12/02/2026</li>
